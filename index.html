@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Deportiva</title>
+
+    <link rel="stylesheet" href="estilo2.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg b">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="imagenes/logo.jpg"  width="30">
+      SportLine
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+
+        <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Categorías</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Zapatillas</a></li>
+            <li><a class="dropdown-item" href="#">Leggins</a></li>
+            <li><a class="dropdown-item" href="#">Polos deportivos</a></li>
+          </ul>
+        </li>
+        </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CARRUSEL -->
+<div id="carouselSport" class="carousel slide" data-bs-ride="carousel" data-bs-interval="6000">
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="imagenes/portada1.jpg" class="d-block w-100" alt="">
+      <h1 class="titulo-slide">ROPA DEPORTIVA PREMIUM</h1>
+      <p class="subtitulo-slide">Comodidad, estilo y rendimiento</p>
+    </div>
+
+    <div class="carousel-item">
+      <img src="imagenes/portada2.jpg" class="d-block w-100" alt="">
+      <h1 class="titulo-slide">NUEVA COLECCIÓN</h1>
+      <p class="subtitulo-slide">Diseñada para tu mejor versión</p>
+    </div>
+
+    <div class="carousel-item">
+      <img src="imagenes/portada3.jpg" class="d-block w-100" alt="">
+      <h1 class="titulo-slide">ENTRENA CON ACTITUD</h1>
+      <p class="subtitulo-slide">Calidad en cada movimiento</p>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselSport" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselSport" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!-- SECCIÓN PRODUCTOS -->
+<section id="productos" class="productos-seccion container py-5">
+    <h2 class="text-center mb-4">Nuestros Productos</h2>
+
+    <div class="row g-4">
+
+        <!-- PRODUCTO 1 -->
+        <div class="col-md-4">
+            <div class="card producto-card">
+                <img src="imagenes/Zapatillas Deportivas.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Zapatillas Runner</h5>
+                    <p class="card-text">Ligeras, cómodas y resistentes.</p>
+                    <button class="btn btn-comprar">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 2 -->
+        <div class="col-md-4">
+            <div class="card producto-card">
+                <img src="imagenes/imagen.leggins.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Leggins ProFit</h5>
+                    <p class="card-text">Ajuste perfecto y tela respirable.</p>
+                    <button class="btn btn-comprar">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCTO 3 -->
+        <div class="col-md-4">
+            <div class="card producto-card">
+                <img src="imagenes/polo.deportivo.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h5 class="card-title">Polo DryFit</h5>
+                    <p class="card-text">Secado rápido y diseño moderno.</p>
+                    <button class="btn btn-comprar">Comprar</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="nosotros-seccion text-center py-5">
+    <h2>Sobre Nosotros</h2>
+    <p>Somos una marca dedicada a ofrecer ropa deportiva de alta calidad con diseño moderno.</p>
+</section>
+
+<!-- FOOTER -->
+<footer id="contacto" class="text-center py-3">
+    <p>© 2025 SportLine | Todos los derechos reservados</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

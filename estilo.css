@@ -1,0 +1,67 @@
+/* NAVBAR */
+.navbar{
+    background-color:  #86ade9!important;
+}
+.navbar-brand{
+    color: hsl(226, 73%, 53%) !important;
+    font-weight: bold;
+}
+.nav-link{
+    color: #101ff0 !important;
+    font-size: 17px;
+}
+.nav-link:hover{
+    color: white !important;
+}
+
+/* CARRUSEL */
+.carousel-item{
+    position: relative;
+}
+.carousel-item img{
+    height: 85vh;
+    object-fit: cover;
+}
+.titulo-slide{
+    position: absolute;
+    top: 40%;
+    left: 8%;
+    color: #409fec;
+    font-size: 3rem;
+    text-shadow: 2px 2px 10px #000;
+}
+.subtitulo-slide{
+    position: absolute;
+    top: 52%;
+    left: 8%;
+    color: hsl(332, 65%, 52%);
+    font-size: 1.5rem;
+    text-shadow: 2px 2px 10px hsl(323, 94%, 57%);
+}
+
+/* PRODUCTOS */
+.producto-card{
+    transition: 0.3s;
+}
+.producto-card:hover{
+    transform: scale(1.04);
+}
+.btn-comprar{
+    background: #101ff0;
+    color: hsl(313, 80%, 44%);
+    width: 100%;
+    transition: .3s;
+}
+.btn-comprar:hover{
+    background: #444;
+}
+
+/* NOSOTROS */
+.nosotros-seccion{
+    background: hwb(249 7% 7%);
+}
+
+footer{
+    background: #111;
+    color: rgb(61, 159, 224);
+}
